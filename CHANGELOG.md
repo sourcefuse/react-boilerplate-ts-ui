@@ -1,3 +1,12 @@
+## [1.1.7](https://github.com/sourcefuse/react-boilerplate-ts-ui/compare/1.1.6...1.1.7) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Bump react-router and react-router-dom to ^7.18.7 ([#88](https://github.com/sourcefuse/react-boilerplate-ts-ui/issues/88)) ([c3ce90a](https://github.com/sourcefuse/react-boilerplate-ts-ui/commit/c3ce90a30ea468a2426ea9e1df1faa8806927943)), closes [#87](https://github.com/sourcefuse/react-boilerplate-ts-ui/issues/87)
+
+
+
 ## [1.1.6](https://github.com/sourcefuse/react-boilerplate-ts-ui/compare/1.1.5...1.1.6) (2026-11-16)
 
 
@@ -31,15 +40,6 @@
 ### Bug Fixes
 
 * **core:** ARC-63 responsive design issue ([7850091](https://github.com/sourcefuse/react-boilerplate-ts-ui/commit/7850091a450ad82b7135d4fd4a669e4e399b0d50)), closes [PR#67](https://github.com/PR/issues/67)
-
-
-
-## [1.1.2](https://github.com/sourcefuse/react-boilerplate-ts-ui/compare/1.1.1...1.1.2) (2023-11-29)
-
-
-### Bug Fixes
-
-* **core:** ARC-69 fix sonar smells ([2a5f689](https://github.com/sourcefuse/react-boilerplate-ts-ui/commit/2a5f68976f234ad64200343f91da71a2a8cf4161))
 
 
 
