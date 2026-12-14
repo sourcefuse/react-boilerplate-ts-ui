@@ -14,6 +14,7 @@ export function setupIntersectionObserverMock({
   class MockIntersectionObserver implements IntersectionObserver {
     readonly root: Element | null = root;
     readonly rootMargin: string = rootMargin;
+    readonly scrollMargin: string = '0px';
     readonly thresholds: ReadonlyArray<number> = thresholds;
     disconnect: () => void = disconnect;
     observe: (target: Element) => void = observe;
